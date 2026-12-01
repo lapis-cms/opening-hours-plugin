@@ -1,0 +1,54 @@
+{
+    "name": "lapis/opening-hours",
+    "description": "Opening hours for Lapis CMS: a block type, closed days, a toolbar panel and schema.org JSON-LD",
+    "type": "library",
+    "keywords": [
+        "lapis",
+        "lapis-plugin",
+        "opening hours",
+        "cms"
+    ],
+    "homepage": "https://lapis-cms.dev",
+    "license": "MIT",
+    "support": {
+        "issues": "https://github.com/lapis-cms/opening-hours-plugin/issues",
+        "source": "https://github.com/lapis-cms/opening-hours-plugin",
+        "docs": "https://lapis-cms.dev/docs/plugins"
+    },
+    "require": {
+        "php": "^8.5",
+        "lapis/cms": "^1.0"
+    },
+    "require-dev": {
+        "pestphp/pest": "^5.3",
+        "carthage-software/mago": "^1.62"
+    },
+    "autoload": {
+        "psr-4": {
+            "Lapis\\OpeningHours\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Lapis\\OpeningHours\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "pest",
+        "format": "mago fmt",
+        "lint": "mago lint",
+        "analyze": "mago analyze",
+        "check": [
+            "mago fmt --check",
+            "@lint",
+            "@analyze",
+            "@test"
+        ]
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable"
+}
