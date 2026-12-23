@@ -20,6 +20,7 @@
         "lapis/cms": "^1.0"
     },
     "require-dev": {
+        "tempest/framework": "^3.21@dev",
         "pestphp/pest": "^5.3",
         "carthage-software/mago": "^1.62"
     },
@@ -50,5 +51,6 @@
             "pestphp/pest-plugin": true
         }
     },
-    "minimum-stability": "stable"
+    "minimum-stability": "stable",
+    "prefer-stable": true
 }
