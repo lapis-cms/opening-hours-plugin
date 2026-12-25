@@ -1,6 +1,6 @@
 # Lapis opening hours
 
-Opening hours for [Lapis CMS](https://lapis-cms.dev): edited on the page like any other block, with closed days, a toolbar panel and schema.org JSON-LD for search engines.
+Let editors update opening hours on a [Lapis CMS](https://lapis-cms.dev) page and manage closure dates in the toolbar. The plugin also supplies the hours to search engines as schema.org JSON-LD.
 
 ```bash
 composer require lapis/opening-hours
